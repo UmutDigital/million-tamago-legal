@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MILLION TAMAGO — Account &amp; Data Deletion</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #FFF8EE; color: #4A2B1D; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
+    .card { background: #FFFBF4; border: 2px solid #7A4A2E; border-radius: 16px; padding: 24px; margin-bottom: 20px; }
+    h1, h2 { color: #5D493D; }
+    code { background: #EFE4D4; padding: 2px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>MILLION TAMAGO (ミリオンたまご) — Account &amp; Data Deletion</h1>
+    <p><strong>App Package:</strong> <code>com.milliontamago.app</code></p>
+    <p><strong>Security Notice:</strong> To prevent unauthorized third-party deletion, accounts cannot be deleted via an unauthenticated web form using a raw guest ID. Deletion requires either in-app authenticated session confirmation or verified Google account ownership via support.</p>
+  </div>
+
+  <div class="card">
+    <h2>Option 1: Delete Directly In-App (Recommended)</h2>
+    <ol>
+      <li>Open <strong>MILLION TAMAGO</strong>.</li>
+      <li>Go to <strong>Settings &rarr; Delete Account</strong> (complete Parental Check if enabled).</li>
+      <li>Confirm deletion. This immediately erases local device storage, marks your server account deleted (<code>deleted_at</code>), unlinks your Google identifier (<code>google_sub = NULL</code>), and cancels active referral reservations.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Option 2: Request Deletion After Uninstalling</h2>
+    <p>Send an email from the Google account linked to Google Recovery (or include your Google Play order ID for verification) to <strong><a href="mailto:umutdigital.support@gmail.com">umutdigital.support@gmail.com</a></strong> with subject <code>MILLION TAMAGO Account Deletion Request</code>. Verified requests are processed within 30 days.</p>
+  </div>
+
+  <div class="card">
+    <h2>Data Deleted vs. Retained</h2>
+    <ul>
+      <li><strong>Deleted / Unlinked:</strong> Local app save data, Google account link (<code>google_sub</code>), active referral slot reservations, and user profile access.</li>
+      <li><strong>Retained (Non-Personal Compliance):</strong> Financial purchase receipt tokens and permanent 1,000,000-egg serial ledger records are retained solely for tax/accounting compliance, Google Play refund revocation, and preventing serial-number reuse.</li>
+    </ul>
+  </div>
+</body>
+</html>
